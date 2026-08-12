@@ -1,0 +1,18 @@
+# Dependencies
+/node_modules/
+
+# Build outputs
+/out/
+/build/
+/dist/
+
+# IDEs and Editor settings
+/.idea/
+/.vscode/
+
+# OS metadata
+.DS_Store
+
+# Caches and logs
+.eslintcache
+*.log*
